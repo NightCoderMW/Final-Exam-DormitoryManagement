@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg_main" android:orientation="vertical" android:padding="20dp">
+
+    <TextView style="@style/TextHero"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Manage Students" />
+
+    <EditText android:id="@+id/etSearch" style="@style/DormInput"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="14dp" android:hint="Search by name or Student ID"
+        android:inputType="text" />
+
+    <ListView android:id="@+id/listStudents"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:layout_marginTop="8dp"
+        android:divider="@null" android:dividerHeight="0dp" android:scrollbars="none" />
+</LinearLayout>

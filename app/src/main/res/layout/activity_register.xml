@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg_main">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+
+        <TextView style="@style/TextHero"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Create Account" />
+
+        <TextView style="@style/TextBody"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" android:textColor="@color/text_secondary"
+            android:text="Fill in your student profile to get started." />
+
+        <!-- Text Input -->
+        <EditText android:id="@+id/etStudentId" style="@style/DormInput"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:hint="Student ID (NIM)" android:inputType="number" />
+        <EditText android:id="@+id/etName" style="@style/DormInput"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:hint="Full name" android:inputType="textPersonName" />
+        <EditText android:id="@+id/etEmail" style="@style/DormInput"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:hint="Email" android:inputType="textEmailAddress" />
+        <EditText android:id="@+id/etPhone" style="@style/DormInput"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:hint="WhatsApp number (e.g. 0812xxxx)" android:inputType="phone" />
+
+        <!-- Password Input -->
+        <FrameLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+            <EditText android:id="@+id/etPassword" style="@style/DormInput"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:paddingEnd="52dp" android:hint="Password (min. 6, letters + numbers)"
+                android:inputType="textPassword" />
+            <ImageView android:id="@+id/ivTogglePassword"
+                android:layout_width="48dp" android:layout_height="match_parent"
+                android:layout_gravity="end" android:padding="12dp"
+                android:contentDescription="Show or hide password"
+                android:background="?attr/selectableItemBackgroundBorderless" />
+        </FrameLayout>
+        <FrameLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+            <EditText android:id="@+id/etConfirmPassword" style="@style/DormInput"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:paddingEnd="52dp" android:hint="Confirm password"
+                android:inputType="textPassword" />
+            <ImageView android:id="@+id/ivToggleConfirm"
+                android:layout_width="48dp" android:layout_height="match_parent"
+                android:layout_gravity="end" android:padding="12dp"
+                android:contentDescription="Show or hide password"
+                android:background="?attr/selectableItemBackgroundBorderless" />
+        </FrameLayout>
+
+        <!-- Spinner -->
+        <TextView style="@style/TextLabel"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:text="Major" />
+        <Spinner android:id="@+id/spMajor" style="@style/DormSpinner"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" />
+
+        <TextView style="@style/TextLabel"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="14dp" android:text="Batch" />
+        <Spinner android:id="@+id/spBatch" style="@style/DormSpinner"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" />
+
+        <!-- Radio Button -->
+        <TextView style="@style/TextLabel"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="14dp" android:text="Gender" />
+        <RadioGroup android:id="@+id/rgGender"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <RadioButton android:id="@+id/rbMale" style="@style/DormRadio"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Male" />
+            <RadioButton android:id="@+id/rbFemale" style="@style/DormRadio"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginStart="24dp" android:text="Female" />
+        </RadioGroup>
+
+        <!-- SeekBar -->
+        <TextView android:id="@+id/tvStayLabel" style="@style/TextLabel"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="14dp" android:text="Length of stay: 6 months" />
+        <SeekBar android:id="@+id/seekStay"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" android:max="11" android:progress="5" />
+
+        <!-- Checkbox -->
+        <CheckBox android:id="@+id/cbAgree" style="@style/DormCheck"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:text="I agree to the dormitory rules and regulations" />
+        <CheckBox android:id="@+id/cbOpenRoommate" style="@style/DormCheck"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Open for roommate (show me on the Find Roommate board)" />
+
+        <!-- Button -->
+        <Button android:id="@+id/btnRegister" style="@style/DormButton"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:text="Register" />
+
+        <TextView android:id="@+id/tvBackToLogin" style="@style/TextBody"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:gravity="center" android:padding="8dp"
+            android:textColor="@color/primary" android:text="Already have an account? Login" />
+    </LinearLayout>
+</ScrollView>

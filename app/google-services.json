@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "145862972845",
+    "project_id": "dormitory-management-app-f1835",
+    "storage_bucket": "dormitory-management-app-f1835.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:145862972845:android:16b47e7cdd1db23fb03d24",
+        "android_client_info": {
+          "package_name": "com.company.dormitory"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1vjIQqnLeLMGycTT8ELhtG-cpG-etRWI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:145862972845:android:51b2e26937ae729db03d24",
+        "android_client_info": {
+          "package_name": "com.example.dormitory"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1vjIQqnLeLMGycTT8ELhtG-cpG-etRWI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

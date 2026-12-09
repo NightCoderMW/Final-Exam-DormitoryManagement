@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg_main" android:orientation="vertical" android:padding="20dp">
+
+    <TextView style="@style/TextHero"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Find Roommate" />
+
+    <LinearLayout style="@style/DormCard"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="14dp">
+
+        <CheckBox android:id="@+id/cbOpen" style="@style/DormCheck"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Open for Roommate" />
+
+        <TextView style="@style/TextLabel"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:text="MY HABITS" />
+        <CheckBox android:id="@+id/cbNoSmoking" style="@style/DormCheck"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Non-smoker" />
+        <CheckBox android:id="@+id/cbEarlySleep" style="@style/DormCheck"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Sleeps early" />
+        <CheckBox android:id="@+id/cbQuietStudy" style="@style/DormCheck"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Quiet study" />
+        <CheckBox android:id="@+id/cbTidy" style="@style/DormCheck"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Neat and clean" />
+
+        <Button android:id="@+id/btnSavePrefs" style="@style/DormButton"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="10dp" android:text="Save Preferences" />
+    </LinearLayout>
+
+    <TextView android:id="@+id/tvListTitle" style="@style/TextTitle"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="18dp" android:text="Candidates (same gender)" />
+
+    <TextView android:id="@+id/tvEmpty" style="@style/TextBody"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:gravity="center"
+        android:textColor="@color/text_secondary" android:visibility="gone"
+        android:text="Nobody is looking for a roommate right now." />
+
+    <ListView android:id="@+id/listRoommates"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:layout_marginTop="4dp"
+        android:divider="@null" android:dividerHeight="0dp" android:scrollbars="none" />
+</LinearLayout>

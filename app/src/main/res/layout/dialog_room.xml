@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="20dp">
+
+    <EditText android:id="@+id/etRoomNumber" style="@style/DormInput"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Room number (e.g. 101)" android:inputType="text" />
+    <TextView style="@style/TextLabel"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:text="Room type" />
+    <Spinner android:id="@+id/spType" style="@style/DormSpinner"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="6dp" />
+    <EditText android:id="@+id/etOccupants" style="@style/DormInput"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:hint="Current occupants" android:inputType="number" />
+    <TextView style="@style/TextLabel"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:text="Gender lock (Shared rooms)" />
+    <Spinner android:id="@+id/spGenderLock" style="@style/DormSpinner"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="6dp" />
+</LinearLayout>

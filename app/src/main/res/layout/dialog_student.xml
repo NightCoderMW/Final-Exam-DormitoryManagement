@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="20dp">
+
+    <TextView android:id="@+id/tvStudentInfo" style="@style/TextLabel"
+        android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <EditText android:id="@+id/etName" style="@style/DormInput"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="10dp" android:hint="Full name" android:inputType="textPersonName" />
+    <EditText android:id="@+id/etPhone" style="@style/DormInput"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="10dp" android:hint="WhatsApp number" android:inputType="phone" />
+    <Spinner android:id="@+id/spMajor" style="@style/DormSpinner"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="10dp" />
+    <Spinner android:id="@+id/spRole" style="@style/DormSpinner"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="10dp" />
+</LinearLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="20dp">
+
+    <EditText android:id="@+id/etStudentId" style="@style/DormInput"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Student ID (NIM)" android:inputType="number" />
+    <EditText android:id="@+id/etDate" style="@style/DormInput"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="10dp" android:hint="Tap to choose a date"
+        android:focusable="false" android:inputType="none" />
+    <Spinner android:id="@+id/spTimeSlot" style="@style/DormSpinner"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="10dp" />
+    <Spinner android:id="@+id/spStatus" style="@style/DormSpinner"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="10dp" />
+</LinearLayout>

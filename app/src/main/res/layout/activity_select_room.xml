@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg_main" android:orientation="vertical" android:padding="20dp">
+
+    <TextView style="@style/TextHero"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Select Room" />
+
+    <Spinner android:id="@+id/spFilter" style="@style/DormSpinner"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="14dp" />
+
+    <TextView android:id="@+id/tvEmpty" style="@style/TextBody"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:gravity="center"
+        android:textColor="@color/text_secondary" android:visibility="gone"
+        android:text="No available rooms match your filter." />
+
+    <ListView android:id="@+id/listRooms"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:layout_marginTop="8dp"
+        android:divider="@null" android:dividerHeight="0dp" android:scrollbars="none" />
+
+    <TextView android:id="@+id/tvSelected" style="@style/TextLabel"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:text="Tap a room to select it" />
+
+    <!-- Pair by Student ID (only for Shared rooms) -->
+    <LinearLayout android:id="@+id/cardPair" style="@style/DormCard"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:visibility="gone">
+        <TextView style="@style/TextTitle"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Already have a roommate?" />
+        <EditText android:id="@+id/etPartnerId" style="@style/DormInput"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:hint="Friend's Student ID (optional)"
+            android:inputType="number" />
+    </LinearLayout>
+
+    <Button android:id="@+id/btnReserve" style="@style/DormButton"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:text="Reserve Room" />
+</LinearLayout>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg_main">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+
+        <TextView android:id="@+id/tvTitle" style="@style/TextHero"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Room Inspection" />
+
+        <LinearLayout style="@style/DormCard"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="14dp">
+            <TextView android:id="@+id/tvInfo" style="@style/TextBody"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Loading..." />
+        </LinearLayout>
+
+        <!-- Mode -->
+        <TextView style="@style/TextLabel"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="18dp" android:text="Inspection type" />
+        <RadioGroup android:id="@+id/rgMode"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <RadioButton android:id="@+id/rbMovingIn" style="@style/DormRadio"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:checked="true" android:text="Moving In" />
+            <RadioButton android:id="@+id/rbMovingOut" style="@style/DormRadio"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginStart="24dp" android:text="Moving Out" />
+        </RadioGroup>
+
+        <!-- Facility checklist (Moving In only) -->
+        <LinearLayout android:id="@+id/cardChecklist" style="@style/DormCard"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+            <TextView style="@style/TextTitle"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Facility Checklist" />
+            <CheckBox android:id="@+id/cbBed" style="@style/DormCheck"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Bed" />
+            <CheckBox android:id="@+id/cbWardrobe" style="@style/DormCheck"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Wardrobe" />
+            <CheckBox android:id="@+id/cbDesk" style="@style/DormCheck"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Study Desk" />
+            <CheckBox android:id="@+id/cbAc" style="@style/DormCheck"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:text="AC / Fan" />
+            <CheckBox android:id="@+id/cbLamp" style="@style/DormCheck"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Lamp" />
+        </LinearLayout>
+
+        <!-- Condition score -->
+        <LinearLayout style="@style/DormCard"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+            <TextView style="@style/TextTitle"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Room Condition Score" />
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="6dp" android:gravity="center_vertical">
+                <TextView android:id="@+id/tvScore" style="@style/TextBody"
+                    android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="Score: 100%" />
+                <TextView android:id="@+id/tvCondition" style="@style/BadgeText"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <SeekBar android:id="@+id/seekCondition"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="6dp" android:max="100" android:progress="100" />
+            <EditText android:id="@+id/etDamageNote" style="@style/DormInput"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" android:minLines="2" android:gravity="top"
+                android:paddingTop="14dp" android:paddingBottom="14dp"
+                android:hint="Record room damage (required when score is below 70%)"
+                android:inputType="textMultiLine" android:visibility="gone" />
+        </LinearLayout>
+
+        <!-- Key status -->
+        <LinearLayout style="@style/DormCard"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+            <TextView style="@style/TextTitle"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Room Key" />
+            <RadioGroup android:id="@+id/rgKey"
+                android:layout_width="match_parent" android:layout_height="wrap_content">
+                <RadioButton android:id="@+id/rbKeyDone" style="@style/DormRadio"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Hand Over Room Key" />
+                <RadioButton android:id="@+id/rbKeyPending" style="@style/DormRadio"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:checked="true" android:text="Pending" />
+            </RadioGroup>
+        </LinearLayout>
+
+        <Button android:id="@+id/btnSave" style="@style/DormButton"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:text="Save Inspection" />
+    </LinearLayout>
+</ScrollView>
